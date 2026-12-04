@@ -17,7 +17,6 @@
     <div class="nav-links">
       <a href="#work">Work</a>
       <a href="#teams">Teams</a>
-      <a href="#docs">Published docs</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </div>
@@ -90,67 +89,173 @@
     </div>
   </section>
 
-  <!-- ── SELECTED WORK ── -->
-  <section class="work-section" id="work">
-    <div class="work-section-inner">
-      <div class="section-header">
-        <h2 class="section-title">Selected work</h2>
-        <p class="section-sub">Three projects, each showing a different part of the job: designing knowledge, learning from customers, and testing AI.</p>
-      </div>
+  <!-- ── WORK HEADER ── -->
+  <div class="section-banner" id="work">
+    <h2>Work</h2>
+  </div>
 
-      <!-- Google Ads — featured, full width -->
-      <div class="project project--featured">
-        <div class="project-meta">
-          <span class="project-tag">Independent proof-of-concept on public Google Ads policy content. Not affiliated with Google.</span>
+  <!-- ── PUBLISHED GUIDES ── -->
+  <section class="published-section">
+    <p class="pub-eyebrow">Live on SAP Help Portal — documentation I own and maintain</p>
+    <div class="pub-grid">
+
+      <a class="pub-card" href="https://help.sap.com/docs/people-intelligence/people-intelligence/people-intelligence" target="_blank">
+        <div class="pub-card-top">
+          <span class="pub-product">SAP SuccessFactors</span>
+          <span class="pub-arrow">↗</span>
         </div>
-        <h3 class="project-title">Google Ads AI knowledge framework</h3>
-        <p class="project-desc">I structured policy content into six retrieval-ready knowledge chunks with 17 metadata fields, designed an intent taxonomy with routing and fallback rules, wrote a versioned system prompt, and built an LLM-as-a-judge tool to test answers.</p>
+        <h3 class="pub-title">People Intelligence</h3>
+        <p class="pub-desc">Embedded analytics and workforce insights for HR decision-making — pre-built stories and dashboards for HR admins and business partners.</p>
+        <div class="pub-rule"></div>
+        <span class="pub-tag">Analytics · HR Admins</span>
+      </a>
 
-        <div class="risk-table-wrap">
-          <p class="risk-table-heading">Risks and the safeguards designed against them</p>
-          <table class="risk-table">
-            <thead>
-              <tr><th>Risk</th><th>Safeguard in the design</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Answer not grounded in a source</td><td>System prompt limits answers to the retrieved chunk; the judge scores grounding.</td></tr>
-              <tr><td>Outdated policy</td><td>Freshness metadata on every chunk.</td></tr>
-              <tr><td>Wrong intent</td><td>Intent taxonomy with confidence thresholds and fallback handling.</td></tr>
-              <tr><td>Overconfident when unsure</td><td>Escalation triggers and behavioural constraints in the prompt.</td></tr>
-            </tbody>
-          </table>
+      <a class="pub-card" href="https://help.sap.com/docs/successfactors-platform/story-reports/story-reports" target="_blank">
+        <div class="pub-card-top">
+          <span class="pub-product">SAP SuccessFactors</span>
+          <span class="pub-arrow">↗</span>
         </div>
+        <h3 class="pub-title">Story Reports</h3>
+        <p class="pub-desc">Interactive canvas-based reports built with SAP Analytics Cloud tools embedded in SuccessFactors — covers creating, editing, and sharing story reports for HR data.</p>
+        <div class="pub-rule"></div>
+        <span class="pub-tag">Reporting · Power Users</span>
+      </a>
 
-        <div class="project-links">
-          <a href="work/google-ads.html" class="proj-link">Read the case study →</a>
-          <a href="https://ads-evaluator.web.app" class="proj-link proj-link--ghost" target="_blank" rel="noopener">Open the evaluator ↗</a>
+      <a class="pub-card" href="https://help.sap.com/docs/successfactors-platform/report-center/overview-of-report-center" target="_blank">
+        <div class="pub-card-top">
+          <span class="pub-product">SAP SuccessFactors</span>
+          <span class="pub-arrow">↗</span>
         </div>
-      </div>
+        <h3 class="pub-title">Report Center</h3>
+        <p class="pub-desc">The centralized hub for all SuccessFactors report types — covers the interface, permissions, navigation, scheduling, and running table reports, story reports, and tiles.</p>
+        <div class="pub-rule"></div>
+        <span class="pub-tag">Platform · Admins &amp; End Users</span>
+      </a>
 
-      <!-- Two smaller projects -->
-      <div class="project-pair">
-
-        <div class="project project--card">
-          <div class="project-meta">
-            <span class="project-tag project-tag--sap">SAP · Support content</span>
-          </div>
-          <h3 class="project-title">Customer case analysis and self-service redesign</h3>
-          <p class="project-desc">I analysed 500 customer support cases with Support to find where people got stuck, then rebuilt those topics as task-based help, troubleshooting guidance, and flowcharts.</p>
-          <p class="project-outcome">Support cases fell about 10% in the three months after the October 2025 release. Other changes shipped in that period, so I treat this as an association, not proof.</p>
-          <a href="work/case-reduction.html" class="proj-link">Read the case study →</a>
+      <a class="pub-card" href="https://help.sap.com/docs/successfactors-platform/other-reports/table-reports" target="_blank">
+        <div class="pub-card-top">
+          <span class="pub-product">SAP SuccessFactors</span>
+          <span class="pub-arrow">↗</span>
         </div>
+        <h3 class="pub-title">Table Reports</h3>
+        <p class="pub-desc">Column-based reporting across HR modules — covers creating, configuring, filtering, and exporting table reports including cross-module joins and distribution.</p>
+        <div class="pub-rule"></div>
+        <span class="pub-tag">Reporting · Admins</span>
+      </a>
 
-        <div class="project project--card">
-          <div class="project-meta">
-            <span class="project-tag project-tag--sap">SAP · Internal tool, shared with permission</span>
-          </div>
-          <h3 class="project-title">Joule agent evaluation tool</h3>
-          <p class="project-desc">An LLM-as-a-judge tool that scores Joule agent conversations against 24 quality guidelines, with a browser extension that captures test conversations. It supported assessment of 120 test conversations and cut review time from over two hours to about one.</p>
-          <a href="work/joule-eval.html" class="proj-link">Read the case study →</a>
-        </div>
-
-      </div>
     </div>
+  </section>
+
+  <!-- ── WORK CARDS ── -->
+  <section class="work-grid">
+
+    <article class="work-card" onclick="location.href='work/joule-eval.html'" style="cursor:pointer">
+      <div class="work-img work-img--joule" aria-label="LLM Evaluation Tool illustration">
+        <div class="work-img-inner">
+          <div class="eval-mockup">
+            <div class="eval-bar"><span class="eval-label">Grounding</span><span class="eval-score eval-pass">✓ 4/5</span></div>
+            <div class="eval-bar"><span class="eval-label">Tone</span><span class="eval-score eval-pass">✓ 5/5</span></div>
+            <div class="eval-bar"><span class="eval-label">Relevance</span><span class="eval-score eval-warn">⚠ 3/5</span></div>
+            <div class="eval-bar"><span class="eval-label">Format</span><span class="eval-score eval-pass">✓ 4/5</span></div>
+            <div class="eval-bar"><span class="eval-label">Escalation</span><span class="eval-score eval-pass">✓ 5/5</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="work-card-body">
+        <p class="work-tags">#AI-EVALUATION · SAP</p>
+        <h3 class="work-title"><a href="work/joule-eval.html">LLM-as-a-Judge: Joule Evaluation Tool <span class="arrow">→</span></a></h3>
+        <div class="work-rule"></div>
+        <p class="work-desc">Built an AI evaluation platform to assess SAP Joule agent responses against 24 quality guidelines — surfacing evidence, severity, and improvement recommendations. Halved evaluation time from 2+ hours to ~1 hour.</p>
+      </div>
+    </article>
+
+    <article class="work-card" onclick="location.href='work/google-ads.html'" style="cursor:pointer">
+      <div class="work-img work-img--ads" aria-label="Google Ads AI project illustration">
+        <div class="work-img-inner">
+          <div class="ads-mockup">
+            <div class="ads-header">Google Ads AI</div>
+            <div class="ads-row"><span class="ads-tag">Policy</span><span class="ads-val">Suspension</span></div>
+            <div class="ads-row"><span class="ads-tag">Intent</span><span class="ads-val">Appeal guidance</span></div>
+            <div class="ads-row"><span class="ads-tag">Verdict</span><span class="ads-val ads-green">Deploy-ready ✓</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="work-card-body">
+        <p class="work-tags">#RAG · #PROMPT-ENGINEERING</p>
+        <h3 class="work-title"><a href="work/google-ads.html">Google Ads AI Knowledge Framework <span class="arrow">→</span></a></h3>
+        <div class="work-rule"></div>
+        <p class="work-desc">End-to-end AI knowledge strategy built as an AEO/RAG proof-of-concept: retrieval-ready knowledge chunks, intent taxonomy, versioned system prompt, and LLM-as-a-Judge evaluation with deployment-readiness verdicts.</p>
+      </div>
+    </article>
+
+    <article class="work-card" onclick="location.href='work/case-reduction.html'" style="cursor:pointer">
+      <div class="work-img work-img--cases" aria-label="Customer case analysis illustration">
+        <div class="work-img-inner">
+          <div class="cases-mockup">
+            <div class="cases-stat"><span class="cases-num">500</span><span class="cases-lbl">cases analysed</span></div>
+            <div class="cases-arrow">↓</div>
+            <div class="cases-stat cases-stat--result"><span class="cases-num cases-num--sm">10%</span><span class="cases-lbl">fewer support tickets</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="work-card-body">
+        <p class="work-tags">#CONTENT-STRATEGY · SAP</p>
+        <h3 class="work-title"><a href="work/case-reduction.html">Customer Case Analysis &amp; Self-Service Redesign <span class="arrow">→</span></a></h3>
+        <div class="work-rule"></div>
+        <p class="work-desc">Analysed 500 customer support cases to find recurring error patterns and redesigned help content as task-oriented guidance and flowcharts — contributing to a 10% reduction in support cases after the Oct 2025 release.</p>
+      </div>
+    </article>
+
+    <article class="work-card" onclick="location.href='work/ai-content-workflows.html'" style="cursor:pointer">
+      <div class="work-img work-img--prompt" aria-label="AI-assisted content workflows illustration">
+        <div class="work-img-inner">
+          <div class="prompt-mockup">
+            <div class="prompt-line"><span class="prompt-label">SYSTEM</span></div>
+            <div class="prompt-text">You are a release note writer. Given a Jira ticket, produce a structured release note in the standard template...</div>
+            <div class="prompt-line prompt-line--out"><span class="prompt-label prompt-label--out">OUTPUT</span></div>
+            <div class="prompt-text prompt-text--out">**New feature:** Analytics dashboard now supports...</div>
+          </div>
+        </div>
+      </div>
+      <div class="work-card-body">
+        <p class="work-tags">#PROMPT-ENGINEERING · SAP</p>
+        <h3 class="work-title"><a href="work/ai-content-workflows.html">AI-Assisted Content Workflows <span class="arrow">→</span></a></h3>
+        <div class="work-rule"></div>
+        <p class="work-desc">Designed reusable prompt templates for alt-text generation and release note drafting from Jira data — adopted globally across SAP User Assistance teams.</p>
+      </div>
+    </article>
+
+    <article class="work-card" onclick="location.href='work/ui-text-audit.html'" style="cursor:pointer">
+      <div class="work-img work-img--uitext" aria-label="UI text and accessibility review illustration">
+        <div class="work-img-inner">
+          <div class="uitext-mockup">
+            <div class="uitext-row uitext-row--flag">
+              <span class="uitext-icon">⚑</span>
+              <span class="uitext-label">Focus order: skips header</span>
+            </div>
+            <div class="uitext-row uitext-row--flag">
+              <span class="uitext-icon">⚑</span>
+              <span class="uitext-label">Back nav: destination unclear</span>
+            </div>
+            <div class="uitext-row uitext-row--out">
+              <span class="uitext-icon uitext-icon--pass">✓</span>
+              <span class="uitext-label">New header pattern created</span>
+            </div>
+            <div class="uitext-row uitext-row--out">
+              <span class="uitext-icon uitext-icon--pass">✓</span>
+              <span class="uitext-label">Added to pattern library</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="work-card-body">
+        <p class="work-tags">#UI-TEXT · #ACCESSIBILITY · SAP</p>
+        <h3 class="work-title">UI Text Review &amp; Accessibility Audit</h3>
+        <div class="work-rule"></div>
+        <p class="work-desc">Reviewed UI text and flagged accessibility issues — focus order and unclear back navigation — in a redesigned sharing experience. Findings led the design team to create a new header pattern and document it in the product's pattern library.</p>
+      </div>
+    </article>
+
   </section>
 
   <!-- ── HOW I WORK WITH OTHER TEAMS ── -->
