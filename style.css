@@ -1086,55 +1086,60 @@ body {
   border-top: 1px solid var(--rule);
 }
 
+.skills-banner {
+  background: var(--ink);
+  color: var(--bg);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  padding: 1.5rem 2.5rem;
+}
+
 .skills-inner {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 3.5rem 2.5rem;
+  padding: 0 2.5rem 3.5rem;
+}
+
+.skill-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0;
+  grid-template-columns: 220px 1fr;
+  gap: 1.5rem 2.5rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--rule);
   align-items: start;
 }
 
-.skills-inner .section-title {
-  grid-column: 1 / -1;
-  margin-bottom: 2rem;
-}
-
-.skill-block {
-  padding: 1.5rem 2rem 1.5rem 0;
-  border-top: 1px solid var(--rule);
-}
-
-.skill-block:last-of-type {
-  padding-right: 0;
-  padding-left: 2rem;
-  border-left: 1px solid var(--rule);
-}
-
-.skill-block:nth-of-type(3) {
-  padding-left: 2rem;
-  border-left: 1px solid var(--rule);
-}
-
-.skill-block-title {
+.skill-row-label {
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-muted);
-  margin-bottom: 0.6rem;
+  line-height: 1.4;
+  padding-top: 0.25rem;
 }
 
-.skill-block-body {
-  font-size: 0.875rem;
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  display: inline-block;
+  font-size: 0.82rem;
   color: var(--ink);
-  line-height: 1.65;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  line-height: 1.4;
 }
 
 .certs-line {
-  grid-column: 1 / -1;
   font-size: 0.875rem;
   color: var(--ink-muted);
   line-height: 1.6;
@@ -1149,6 +1154,7 @@ body {
   text-decoration: none;
   border-bottom: 1px solid var(--rule);
 }
+
 
 .certs-line a:hover {
   border-color: var(--ink);
@@ -1274,9 +1280,7 @@ body {
   .work-grid { grid-template-columns: 1fr; padding: 1.5rem; }
   .work-card:nth-child(even) { padding-left: 0; border-left: none; }
   .skills-inner { grid-template-columns: 1fr; }
-  .skill-block,
-  .skill-block:nth-of-type(3),
-  .skill-block:last-of-type { padding: 1.25rem 0; border-left: none; }
+  .skill-row { grid-template-columns: 1fr; gap: 1rem; }
   .exp-entry { grid-template-columns: 1fr; gap: 0.75rem; }
 }
 
