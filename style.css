@@ -1087,8 +1087,8 @@ body {
 }
 
 .skills-banner {
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--banner-bg);
+  color: var(--banner-fg);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: clamp(3.5rem, 10vw, 7rem);
   font-weight: 900;
@@ -1145,8 +1145,8 @@ body {
 }
 
 .certs-banner {
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--banner-bg);
+  color: var(--banner-fg);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: clamp(3.5rem, 10vw, 7rem);
   font-weight: 900;
@@ -1189,7 +1189,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--bg);
+  color: var(--banner-fg);
   background: var(--ink-muted);
   border-radius: 999px;
   padding: 0.15rem 0.5rem;
@@ -1202,8 +1202,8 @@ body {
 }
 
 .cert-tag--linked:hover {
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--banner-bg);
+  color: var(--banner-fg);
 }
 
 .cert-tag--muted {
