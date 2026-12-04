@@ -27,7 +27,7 @@
   --bg:       #f0e8d8;
   --ink:      #1a1410;
   --ink-mid:  #3a2e20;
-  --ink-muted:#7a6a50;
+  --ink-muted:#5e5040;
   --banner-bg:#1a1410;
   --banner-fg:#f0e8d8;
   --card-bg:  #f0e8d8;
@@ -45,7 +45,7 @@
   --bg:       #d8ede6;
   --ink:      #0a1f18;
   --ink-mid:  #1a3a2c;
-  --ink-muted:#4a7060;
+  --ink-muted:#3a5a4c;
   --banner-bg:#0a1f18;
   --banner-fg:#d8ede6;
   --card-bg:  #d8ede6;
@@ -60,7 +60,10 @@
 }
 
 /* ── Base ── */
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
 
 body {
   background: var(--bg);
@@ -69,6 +72,7 @@ body {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 /* ── Nav ── */
@@ -152,6 +156,7 @@ body {
   align-items: flex-start;
   margin-bottom: 0;
   gap: 2rem;
+  min-width: 0;
 }
 
 .hero-meta {
@@ -185,7 +190,9 @@ body {
 }
 
 .hero-illustration {
-  flex-shrink: 0;
+  flex-shrink: 1;
+  flex-basis: 340px;
+  min-width: 0;
   width: 340px;
   color: var(--ink);
   opacity: 0.6;
@@ -241,10 +248,10 @@ body {
   padding-top: 0.25rem;
 }
 
-/* Facts grid — 3 columns, each item separated by rule */
+/* Facts grid — 2 columns, each item separated by rule */
 .hero-facts {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   border-top: 1px solid var(--rule);
   margin-bottom: 1.5rem;
 }
@@ -264,6 +271,7 @@ body {
 
 .fact-item:nth-child(even) {
   padding-left: 1.5rem;
+  border-right: none;
 }
 
 /* Company name strip */
@@ -940,7 +948,7 @@ body {
 
 .contact-sub {
   font-size: 0.95rem;
-  color: rgba(255,255,255,0.45);
+  color: rgba(255,255,255,0.6);
   max-width: 480px;
   line-height: 1.6;
   margin-bottom: 2.5rem;
@@ -1022,8 +1030,8 @@ body {
 @media (max-width: 900px) {
   .hero-tagline-row { grid-template-columns: 1fr; gap: 1rem; }
   .hero-facts { grid-template-columns: 1fr 1fr; }
-  .fact-item:nth-child(odd) { border-right: none; padding-right: 0; }
-  .fact-item:nth-child(even) { padding-left: 0; }
+  .fact-item:nth-child(odd) { border-right: 1px solid var(--rule); padding-right: 1.5rem; }
+  .fact-item:nth-child(even) { padding-left: 1.5rem; }
   .pub-grid { grid-template-columns: 1fr 1fr; }
   .work-grid { grid-template-columns: 1fr; padding: 1.5rem; }
   .work-card:nth-child(even) { padding-left: 0; border-left: none; }
